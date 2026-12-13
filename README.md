@@ -1,1 +1,0 @@
-# enterprise-delivery-management-system
